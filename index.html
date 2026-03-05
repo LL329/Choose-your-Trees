@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trees Commercial Grow</title>
+    <!-- CDN -> tailwind and daisyUi  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main class="container mx-auto text-center">
+      <h2 class="text-[#4ADE80] text-4xl font-bold">Choose Your Trees</h2>
+      <div class="grid grid-cols-12 gap-8">
+        <!-- Catagories  -->
+
+        <div class="bg-green-500 col-span-3 rounded">
+          <h2 class="text-2xl font-bold">Catagories</h2>
+          <div>
+            <button class="btn btn-success w-full" id="allTreesbtn">
+              All Trees
+            </button>
+
+            <!-- Catagories container  -->
+            <div id="categoriesContainer" class="space-y-3">
+              <!-- catagories will be dynamically loaded hare by js -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Trees  -->
+
+        <div class="bg-yellow-500 col-span-6">Trees</div>
+
+        <!-- Card  -->
+
+        <div class="bg-purple-500 col-span-3">Card</div>
+      </div>
+    </main>
+
+    <!-- Script file link from hare  -->
+    <script src="./script/script.js"></script>
+  </body>
+</html>
